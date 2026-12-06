@@ -1,0 +1,20 @@
+{
+  "name": "groundingdino_py",
+  "package": "groundingdino-py",
+  "version": "1.0.0",
+  "title": "مكتبة groundingdino_py — مكتبة groundingdino للغة APL للغة APL",
+  "description": "مكتبة groundingdino للغة APL. كلمات عربية للغة APL تلف حزمة groundingdino.",
+  "entry": "groundingdino_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "groundingdino-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "groundingdino_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-groundingdino_py"
+}
